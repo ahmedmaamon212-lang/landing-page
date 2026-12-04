@@ -1,0 +1,157 @@
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #F9FAF8;
+    font-size: 24px;
+    background-color: #1F2937;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    background-color: #1F2937;
+    height: 40vh;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+
+main div {
+   background-color: transparent;
+   width: 26%;
+   height: 300px;
+
+}
+
+.imgs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.para {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.right button {
+    background-color: #3882F6;
+    font-size: 25px;
+    color: white;
+    font-weight: 900;
+    border-radius: 10px;
+    padding: 3px 10px 3px 10px;
+    
+}
+
+.under_hero {
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: 800;
+    margin: 15px 0 15px 0;
+}
+
+.subtext {
+    display: flex;
+    justify-content: space-between;
+    height: 30vh;
+}
+
+.card {
+   
+    width: 200px;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.card div {
+    background-color: aliceblue;
+    width: 100%;
+    height: 60%;
+    border-radius: 10px;
+    border: 8px solid skyblue;
+}
+
+.card p {
+    font-size: 22px;
+}
+
+.container {
+display: flex;
+flex-direction: row;
+justify-content: center;
+gap: 100px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #E5E7EB;
+    font-size: 30px;
+    margin-bottom: 20vh;
+}
+
+.footer p {
+   width: 40%;
+}
+
+.footer .nara {
+    align-self:flex-end;
+}
+
+.last {
+    
+    width: 60%;
+    height: 15vh;
+    background-color: #3882F6;
+    border-radius: 10px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+
+.last button {
+    background-color: transparent;
+    height: 35%;
+    font-size: 20px;
+    padding: 0 20px 0 20px;
+    border-radius: 15px;
+    border: 3px solid whitesmoke;
+}
+
+.hero {
+    font-size: 36px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
